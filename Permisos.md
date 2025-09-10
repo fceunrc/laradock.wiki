@@ -50,6 +50,6 @@ Podés cambiar el USER en el .env de Laradock:
 
 Luego reconstruir los contenedores para que tome los cambios:
 
-`docker-compose build workspace php-fpm`
+`docker compose build workspace php-fpm`
 
-`docker-compose up -d`
+`docker compose up -d`
