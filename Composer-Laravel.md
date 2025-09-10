@@ -1,3 +1,12 @@
+`composer create-project laravel/laravel`
+
+Este comando instala laravel y crea el composer
+
+Para ejecutar y guardarlo en el directorio actual. Que es lo que pasará normalmente en Laradoc:
+
+`composer create-project laravel/laravel`
+
+
 ## Mensaje 2 — Asistente
 Perfecto, te explico paso a paso cómo hacerlo dentro de **Laradock** para tu proyecto `mdl`:
 
